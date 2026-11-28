@@ -9340,9 +9340,9 @@ json5@^2.1.2:
     minimist "^1.2.5"
 
 jsonata@^1.8.1:
-  version "1.8.1"
-  resolved "https://registry.yarnpkg.com/jsonata/-/jsonata-1.8.1.tgz#75f942971a1fe1019c86690e1ddc2af7e21dbec9"
-  integrity sha512-Lw1ApNtYH9i/lWBuRSm1I/xfhPyTvlVslVIaGLW/bxFimxQYzQx2y3+DNRmbx5mmCmRb+bCLdIJasEFyb+aUlQ==
+  version "1.8.11"
+  resolved "https://registry.yarnpkg.com/jsonata/-/jsonata-1.8.11.tgz#2901ac86e99dcdd52ce370082b5863abcfe04c47"
+  integrity sha512-MV3wJ9Oy/Pe81qxqFsRQfzZxUfySbFlJ5G59IvNM0oeN7W+MUgZUhB7KlKzk0qTL9nKfNXHGRTZ93LXr/mzznA==
 
 jsonfile@^2.1.0:
   version "2.4.0"
