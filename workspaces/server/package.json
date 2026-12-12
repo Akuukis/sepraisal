@@ -35,7 +35,7 @@
         "aws-lambda": "^1.0.5",
         "cors": "^2.8.5",
         "express": "^4.17.1",
-        "mongodb": "^3.5.4",
+        "mongodb": "^7.9.0",
         "node-fetch": "^2.6.0"
     },
     "devDependencies": {
